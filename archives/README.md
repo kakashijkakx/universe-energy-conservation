@@ -1,13 +1,13 @@
-# Archives
+# Αρχεία
 
-Historical energy state snapshots.
+Ιστορικά στιγμιότυπα κατάστασης ενέργειας.
 
-Each archive entry contains:
+Κάθε εγγραφή αρχείου περιέχει:
 
-- Timeline signature at time of capture
-- Aggregate energy totals across accessible branches
-- Detected leakage events
-- Applied conservation actions (if any)
-- Verification hash against the previous stable state
+- Υπογραφή χρονογραμμής κατά τη στιγμή της σύλληψης
+- Συγκεντρωτικά σύνολα ενέργειας σε προσβάσιμους κλάδους
+- Ανιχνευμένα γεγονότα διαρροής
+- Εφαρμοσμένες ενέργειες διατήρησης (εάν υπάρχουν)
+- Hash επαλήθευσης έναντι της προηγούμενης σταθερής κατάστασης
 
-Archives are append-only. Corrections are recorded as new entries, never by mutation.
+Τα αρχεία είναι μόνο για προσθήκη (append-only). Οι διορθώσεις καταγράφονται ως νέες εγγραφές, ποτέ με μετάλλαξη.
