@@ -1,33 +1,33 @@
-# PEC-001 — Baseline Energy Signature Capture
+# PEC-001 — Σύλληψη Υπογραφής Βασικής Ενέργειας
 
-**Status:** Recovered  
-**Version:** 1.0  
-**Timeline Anchor:** Prime
+**Κατάσταση:** Ανακτημένο  
+**Έκδοση:** 1.0  
+**Άγκυρα Χρονογραμμής:** Πρωταρχική
 
-## Purpose
+## Σκοπός
 
-Establish a calibrated energy baseline for the current timeline before any conservation action is taken.
+Καθιέρωση βαθμονομημένης ενεργειακής βάσης για την τρέχουσα χρονογραμμή πριν από οποιαδήποτε ενέργεια διατήρησης.
 
-## Entry Conditions
+## Συνθήκες Εισόδου
 
-- Instrument suite has completed self-test
-- Current timeline signature is available and stable for at least one measurement cycle
-- No active leakage alerts above threshold Λ
+- Η σουίτα οργάνων έχει ολοκληρώσει τον αυτοέλεγχο
+- Η τρέχουσα υπογραφή χρονογραμμής είναι διαθέσιμη και σταθερή για τουλάχιστον έναν κύκλο μέτρησης
+- Δεν υπάρχουν ενεργές ειδοποιήσεις διαρροής πάνω από το όριο Λ
 
-## Procedure
+## Διαδικασία
 
-1. Record the current timeline signature hash.
-2. Capture aggregate energy readings across all monitored branches.
-3. Compute Branch Drift Coefficient relative to the last verified prime-timeline zero-point.
-4. Write the complete measurement set to the archive with full causal metadata.
-5. Verify the written record against the instrument checksums.
+1. Καταγράψτε τον τρέχοντα κατακερματισμό υπογραφής χρονογραμμής.
+2. Συλλάβετε συγκεντρωτικές ενεργειακές μετρήσεις σε όλους τους παρακολουθούμενους κλάδους.
+3. Υπολογίστε τον Συντελεστή Απόκλισης Κλάδου σε σχέση με το τελευταίο επαληθευμένο σημείο μηδενισμού της πρωταρχικής χρονογραμμής.
+4. Γράψτε το πλήρες σύνολο μετρήσεων στο αρχείο με πλήρη αιτιακά μεταδεδομένα.
+5. Επαληθεύστε την καταγεγραμμένη εγγραφή έναντι των αθροισμάτων ελέγχου των οργάνων.
 
-## Exit Verification
+## Επαλήθευση Εξόδου
 
-- Archive entry exists and is immutable
-- Measurement variance is within accepted calibration bounds
-- No new leakage events were triggered during capture
+- Η εγγραφή αρχείου υπάρχει και είναι αμετάβλητη
+- Η διακύμανση μέτρησης βρίσκεται εντός αποδεκτών ορίων βαθμονόμησης
+- Δεν προκλήθηκαν νέα γεγονότα διαρροής κατά τη διάρκεια της σύλληψης
 
-## Notes
+## Σημειώσεις
 
-This protocol is mandatory. All subsequent conservation actions reference the baseline established here.
+Αυτό το πρωτόκολλο είναι υποχρεωτικό. Όλες οι επακόλουθες ενέργειες διατήρησης αναφέρονται στη βάση που καθιερώθηκε εδώ.
