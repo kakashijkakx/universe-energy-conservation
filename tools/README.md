@@ -1,7 +1,7 @@
-# Tools
+# Εργαλεία
 
-Reference implementations and utilities for applying the conservation protocols.
+Υλοποιήσεις αναφοράς και βοηθητικά εργαλεία για την εφαρμογή των πρωτοκόλλων διατήρησης.
 
-These tools are deliberately minimal. They exist to demonstrate correct measurement, logging, and verification patterns rather than to provide production-scale automation.
+Αυτά τα εργαλεία είναι σκόπιμα ελάχιστα. Υπάρχουν για να επιδείξουν σωστά πρότυπα μέτρησης, καταγραφής και επαλήθευσης και όχι για να παρέχουν αυτοματοποίηση σε κλίμακα παραγωγής.
 
-Any tool that performs irreversible actions must require explicit confirmation and must write a full causal record to the archive before proceeding.
+Οποιοδήποτε εργαλείο που εκτελεί μη αντιστρεπτές ενέργειες πρέπει να απαιτεί ρητή επιβεβαίωση και να γράφει πλήρες αιτιακό αρχείο στο αρχείο πριν προχωρήσει.
