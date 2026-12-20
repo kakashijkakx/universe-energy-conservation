@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PEC-001 — Baseline Energy Signature Capture</title>
+  <style>
+    :root {
+      --ink: #12100d;
+      --surface: #1c1915;
+      --foreground: #f4efe6;
+      --copper: #d4894a;
+      --paper: #f7f2ea;
+      --muted: #a89f91;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "IBM Plex Mono", "SF Mono", "Cascadia Code", "Consolas", monospace;
+      background: var(--ink);
+      color: var(--foreground);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem 5rem;
+    }
+
+    .back {
+      display: inline-block;
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-decoration: none;
+      margin-bottom: 2rem;
+    }
+
+    .back:hover {
+      color: var(--copper);
+    }
+
+    .meta {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.75rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .meta span {
+      color: var(--copper);
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--paper);
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    .status-badge {
+      display: inline-block;
+      border: 1px solid var(--copper);
+      color: var(--copper);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      padding: 0.25rem 0.6rem;
+      text-transform: uppercase;
+      margin-bottom: 2.5rem;
+    }
+
+    section {
+      margin-bottom: 2.75rem;
+    }
+
+    h2 {
+      font-size: 0.8rem;
+      color: var(--copper);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      font-size: 0.93rem;
+    }
+
+    ol {
+      padding-left: 1.4rem;
+      margin: 1rem 0;
+    }
+
+    li {
+      margin-bottom: 0.55rem;
+      font-size: 0.92rem;
+    }
+
+    ul {
+      list-style: none;
+      margin: 0.75rem 0;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 1.3rem;
+      margin-bottom: 0.45rem;
+    }
+
+    ul li::before {
+      content: "–";
+      position: absolute;
+      left: 0;
+      color: var(--copper);
+    }
+
+    .note {
+      background: var(--surface);
+      border-left: 3px solid var(--copper);
+      padding: 1rem 1.25rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 1.5rem;
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(212, 137, 74, 0.2);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--copper);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="../index.html" class="back">← Back to archive</a>
+
+    <div class="meta">
+      <div>Protocol ID: <span>PEC-001</span></div>
+      <div>Version: <span>1.0</span></div>
+      <div>Timeline Anchor: <span>Prime</span></div>
+    </div>
+
+    <h1>Baseline Energy Signature Capture</h1>
+    <div class="status-badge">Recovered</div>
+
+    <section>
+      <h2>Purpose</h2>
+      <p>
+        Establish a calibrated energy baseline for the current timeline before any conservation action is taken.
+      </p>
+    </section>
+
+    <section>
+      <h2>Entry Conditions</h2>
+      <ul>
+        <li>Instrument suite has completed self-test</li>
+        <li>Current timeline signature is available and stable for at least one measurement cycle</li>
+        <li>No active leakage alerts above threshold Λ</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Procedure</h2>
+      <ol>
+        <li>Record the current timeline signature hash.</li>
+        <li>Capture aggregate energy readings across all monitored branches.</li>
+        <li>Compute Branch Drift Coefficient relative to the last verified prime-timeline zero-point.</li>
+        <li>Write the complete measurement set to the archive with full causal metadata.</li>
+        <li>Verify the written record against the instrument checksums.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Exit Verification</h2>
+      <ul>
+        <li>Archive entry exists and is immutable</li>
+        <li>Measurement variance is within accepted calibration bounds</li>
+        <li>No new leakage events were triggered during capture</li>
+      </ul>
+    </section>
+
+    <div class="note">
+      This protocol is mandatory. All subsequent conservation actions reference the baseline established here.
+    </div>
+
+    <footer>
+      Universe Energy Conservation · <a href="../index.html">Archive Home</a>
+    </footer>
+  </div>
+</body>
+</html>
