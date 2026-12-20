@@ -1,13 +1,13 @@
-# Standards
+# Πρότυπα
 
-Measurement units and calibration references that remain valid under timeline drift.
+Μονάδες μέτρησης και αναφορές βαθμονόμησης που παραμένουν έγκυρες υπό την απόκλιση χρονογραμμής.
 
-## Core Units
+## Βασικές Μονάδες
 
-- **Prime Joule (PJ)** — Reference energy unit anchored to the prime timeline zero-point.
-- **Branch Drift Coefficient (BDC)** — Dimensionless measure of cumulative divergence from the prime timeline.
-- **Leakage Threshold (Λ)** — Maximum allowable energy transfer rate across dimensional boundaries before intervention is required.
+- **Prime Joule (PJ)** — Μονάδα ενέργειας αναφοράς αγκυρωμένη στο σημείο μηδενισμού της πρωταρχικής χρονογραμμής.
+- **Συντελεστής Απόκλισης Κλάδου (BDC)** — Αδιάστατο μέτρο της σωρευτικής απόκλισης από την πρωταρχική χρονογραμμή.
+- **Όριο Διαρροής (Λ)** — Μέγιστος επιτρεπόμενος ρυθμός μεταφοράς ενέργειας πέρα από διαστασιακά όρια πριν απαιτηθεί παρέμβαση.
 
-## Calibration Notes
+## Σημειώσεις Βαθμονόμησης
 
-All instruments must be re-zeroed against the current timeline signature before any conservation action. Failure to do so produces non-comparable records.
+Όλα τα όργανα πρέπει να επανεκκινίζονται (re-zeroed) έναντι της τρέχουσας υπογραφής χρονογραμμής πριν από οποιαδήποτε ενέργεια διατήρησης. Η αποτυχία να γίνει αυτό παράγει μη συγκρίσιμα αρχεία.
