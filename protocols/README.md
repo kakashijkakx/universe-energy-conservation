@@ -1,21 +1,21 @@
-# Protocols
+# Πρωτόκολλα
 
-Canonical conservation procedures recovered from the prime timeline.
+Κανονικές διαδικασίες διατήρησης που ανακτήθηκαν από την πρωταρχική χρονογραμμή.
 
-Each protocol is versioned, signed against a timeline signature, and includes:
+Κάθε πρωτόκολλο είναι εκδοσιοποιημένο, υπογεγραμμένο έναντι υπογραφής χρονογραμμής και περιλαμβάνει:
 
-- Entry conditions
-- Measurement requirements
-- Reversible steps
-- Irreversible safeguards
-- Exit verification
+- Συνθήκες εισόδου
+- Απαιτήσεις μέτρησης
+- Αντιστρεπτά βήματα
+- Μη αντιστρεπτές διασφαλίσεις
+- Επαλήθευση εξόδου
 
-## Index
+## Ευρετήριο
 
-| Protocol ID | Title | Status |
-|-------------|-------|--------|
-| PEC-001 | Baseline Energy Signature Capture | Recovered |
-| PEC-002 | Dimensional Leakage Detection | Partial |
-| PEC-003 | Branch Stabilization Sequence | Placeholder |
+| ID Πρωτοκόλλου | Τίτλος | Κατάσταση |
+|----------------|--------|-----------|
+| PEC-001 | Σύλληψη Υπογραφής Βασικής Ενέργειας | Ανακτημένο |
+| PEC-002 | Ανίχνευση Διαστασιακής Διαρροής | Μερικό |
+| PEC-003 | Ακολουθία Σταθεροποίησης Κλάδου | Υπό κατασκευή |
 
-More protocols will be restored as records are verified.
+Περισσότερα πρωτόκολλα θα αποκατασταθούν καθώς επαληθεύονται τα αρχεία.
