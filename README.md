@@ -1,92 +1,92 @@
-# Universe Energy Conservation
+# Διατήρηση Ενέργειας του Σύμπαντος
 
-**Archival protocols recovered from the prime timeline.**
+**Αρχειακά πρωτόκολλα που ανακτήθηκαν από την πρωταρχική χρονογραμμή.**
 
-A precise, long-term system for monitoring, measuring, and conserving energy across all known branches of the multiverse.
-
----
-
-## Purpose
-
-Energy is finite. Timelines diverge. Waste accumulates.
-
-This repository preserves the canonical methods used in the prime timeline to:
-
-- Detect energy leakage across dimensional boundaries
-- Enforce conservation invariants at the scale of universes
-- Archive measurement standards that remain stable under timeline drift
-- Restore efficiency after catastrophic branching events
-
-The goal is not optimization for a single reality. The goal is permanence.
+Ένα ακριβές, μακροπρόθεσμο σύστημα για την παρακολούθηση, μέτρηση και διατήρηση της ενέργειας σε όλους τους γνωστούς κλάδους του πολυσύμπαντος.
 
 ---
 
-## Core Principles
+## Σκοπός
 
-1. **Measurement precedes action**  
-   No intervention is permitted without a calibrated baseline recorded under the current timeline signature.
+Η ενέργεια είναι πεπερασμένη. Οι χρονογραμμές αποκλίνουν. Τα απόβλητα συσσωρεύονται.
 
-2. **Irreversibility is expensive**  
-   Prefer reversible operations. Log every irreversible change with full causal context.
+Αυτό το αποθετήριο διατηρεί τις κανονικές μεθόδους που χρησιμοποιήθηκαν στην πρωταρχική χρονογραμμή για:
 
-3. **Local efficiency, global conservation**  
-   Local systems may trade energy. The total across all accessible branches must trend toward stability.
+- Ανίχνευση διαρροής ενέργειας πέρα από διαστασιακά όρια
+- Εφαρμογή αναλλοίωτων διατήρησης στην κλίμακα των συμπάντων
+- Αρχειοθέτηση προτύπων μέτρησης που παραμένουν σταθερά υπό την απόκλιση χρονογραμμής
+- Αποκατάσταση της αποδοτικότητας μετά από καταστροφικά γεγονότα διακλάδωσης
 
-4. **Archive first**  
-   Every protocol, every measurement, every failure is written into the permanent record before it is acted upon.
+Ο στόχος δεν είναι η βελτιστοποίηση για μία μόνο πραγματικότητα. Ο στόχος είναι η μονιμότητα.
 
 ---
 
-## Repository Structure
+## Βασικές Αρχές
+
+1. **Η μέτρηση προηγείται της δράσης**  
+   Καμία παρέμβαση δεν επιτρέπεται χωρίς βαθμονομημένη βάση που έχει καταγραφεί υπό την τρέχουσα υπογραφή χρονογραμμής.
+
+2. **Η μη αντιστρεψιμότητα είναι ακριβή**  
+   Προτιμήστε αντιστρεπτές λειτουργίες. Καταγράψτε κάθε μη αντιστρεπτή αλλαγή με πλήρες αιτιακό πλαίσιο.
+
+3. **Τοπική αποδοτικότητα, παγκόσμια διατήρηση**  
+   Τα τοπικά συστήματα μπορούν να ανταλλάσσουν ενέργεια. Το σύνολο σε όλους τους προσβάσιμους κλάδους πρέπει να τείνει προς τη σταθερότητα.
+
+4. **Αρχειοθέτηση πρώτα**  
+   Κάθε πρωτόκολλο, κάθε μέτρηση, κάθε αποτυχία καταγράφεται στο μόνιμο αρχείο πριν από οποιαδήποτε ενέργεια.
+
+---
+
+## Δομή Αποθετηρίου
 
 ```
 universe-energy-conservation/
-├── protocols/          # Canonical conservation procedures
-├── standards/          # Measurement units and calibration references
-├── archives/           # Historical energy state snapshots
-├── tools/              # Reference implementations and utilities
-└── docs/               # Extended documentation and recovery notes
+├── protocols/          # Κανονικές διαδικασίες διατήρησης
+├── standards/          # Μονάδες μέτρησης και αναφορές βαθμονόμησης
+├── archives/           # Ιστορικά στιγμιότυπα κατάστασης ενέργειας
+├── tools/              # Υλοποιήσεις αναφοράς και βοηθητικά εργαλεία
+└── docs/               # Εκτεταμένη τεκμηρίωση και σημειώσεις ανάκτησης
 ```
 
 ---
 
-## Status
+## Κατάσταση
 
-This repository is an active recovery effort.
+Αυτό το αποθετήριο είναι μια ενεργή προσπάθεια ανάκτησης.
 
-Content is being reconstructed from surviving prime-timeline records. Expect incomplete sections, placeholder measurement data, and ongoing verification against cross-timeline consistency checks.
-
----
-
-## Aesthetic & Tone
-
-This archive follows a strict visual and linguistic standard:
-
-- Warm-dark surfaces
-- Copper accents for emphasis and active states
-- Precise, archival language
-- No speculative flourish that cannot be measured
-
-Color reference (for any generated materials):
-
-| Role       | Hex       |
-|------------|-----------|
-| Ink        | `#12100d` |
-| Surface    | `#1c1915` |
-| Foreground | `#f4efe6` |
-| Copper     | `#d4894a` |
-| Paper      | `#f7f2ea` |
+Το περιεχόμενο ανακατασκευάζεται από επιζώντα αρχεία της πρωταρχικής χρονογραμμής. Αναμένονται ελλιπείς ενότητες, δεδομένα μέτρησης υπό κατασκευή και συνεχής επαλήθευση έναντι ελέγχων συνέπειας μεταξύ χρονογραμμών.
 
 ---
 
-## Contributing
+## Αισθητική & Τόνος
 
-This is a recovery archive, not an open collaboration space in the conventional sense.
+Αυτό το αρχείο ακολουθεί αυστηρό οπτικό και γλωσσικό πρότυπο:
 
-If you possess verified prime-timeline fragments, measurement logs, or calibration data that can be cross-checked against existing records, open an issue with full provenance.
+- Θερμές-σκούρες επιφάνειες
+- Χάλκινες τονισμοί για έμφαση και ενεργές καταστάσεις
+- Ακριβής, αρχειακή γλώσσα
+- Καμία κερδοσκοπική διακόσμηση που δεν μπορεί να μετρηθεί
 
-Unverified material will be quarantined.
+Αναφορά χρωμάτων (για οποιαδήποτε παραγόμενα υλικά):
+
+| Ρόλος       | Hex       |
+|-------------|-----------|
+| Μελάνι      | `#12100d` |
+| Επιφάνεια   | `#1c1915` |
+| Προσκήνιο   | `#f4efe6` |
+| Χαλκός      | `#d4894a` |
+| Χαρτί       | `#f7f2ea` |
 
 ---
 
-*Recovered. Verified. Conserved.*
+## Συμβολή
+
+Αυτό είναι ένα αρχείο ανάκτησης, όχι ένας συμβατικός χώρος ανοιχτής συνεργασίας.
+
+Εάν κατέχετε επαληθευμένα θραύσματα πρωταρχικής χρονογραμμής, αρχεία μέτρησης ή δεδομένα βαθμονόμησης που μπορούν να διασταυρωθούν με υπάρχοντα αρχεία, ανοίξτε ένα issue με πλήρη προέλευση.
+
+Μη επαληθευμένο υλικό θα τεθεί σε καραντίνα.
+
+---
+
+*Ανακτήθηκε. Επαληθεύτηκε. Διατηρήθηκε.*
