@@ -1,5 +1,5 @@
-# Documentation
+# Τεκμηρίωση
 
-Extended recovery notes, cross-timeline consistency reports, and historical context.
+Εκτεταμένες σημειώσεις ανάκτησης, αναφορές συνέπειας μεταξύ χρονογραμμών και ιστορικό πλαίσιο.
 
-This section grows as additional prime-timeline fragments are verified and integrated.
+Αυτή η ενότητα μεγαλώνει καθώς επαληθεύονται και ενσωματώνονται επιπλέον θραύσματα πρωταρχικής χρονογραμμής.
